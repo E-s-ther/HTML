@@ -1,0 +1,33 @@
+*{
+    padding: 0; /*quitar el margen*/
+    margin: 10px;; /*quitar margenes*/
+   /* background-color: /*cambia el fondo de color*/
+}
+
+body{
+    font-family: 'Courier New', Courier, monospace;/*cambia el tipo de letra de todo*/
+}
+
+nav{
+    background-color: aqua;/*cambia el color de fondo de todo el menú*/
+}
+
+nav ul{
+    display: flex; /*flex-uno detras del otro en el menú*/
+    list-style: none; /*se quitan los puntos de la lista*/
+    justify-content: center; /*centra el menu*/
+}
+
+nav ul li{
+    margin: 10px;/*separa la lista en horizontal*/
+}
+
+nav ul li:hover{
+    background-color: blue;/*cuando ponga el cursor encima de la letras, aparezca ese color de fondo*/
+    font-weight: bold;/*cuando ponga el cursor encima de las letras,esas letras se pongan de color azul*/
+}
+
+li a {
+    text-decoration: none; /*cambia el enlace,sin subrayado ni cambio de color azul a rojo*/
+    color: black; /*cambia color de la letras del listao*/
+}
